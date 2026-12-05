@@ -22,8 +22,8 @@ export const SITE = {
   location: 'Itaperuna - RJ',
   slogan: 'Mais do que tratamentos, realizamos sorrisos.',
   hours: 'Segunda a sexta, 08h às 18h',
-  instagramHandle: '@dr.lucaslabelta',
-  instagramUrl: 'https://instagram.com/dr.lucaslabelta',
+  instagramHandle: '@dr.lucaslabetta',
+  instagramUrl: 'https://instagram.com/dr.lucaslabetta',
   /** Busca no Google Maps — sem endereço inventado. Trocar por link direto quando o endereço for confirmado. */
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=' +

@@ -44,7 +44,7 @@ Depois, aponte o domínio e preencha a tag `canonical` no `index.html`.
 4. **Política de Privacidade** — texto-base em `src/components/PrivacyModal.tsx`; revisar com o profissional.
 5. **Endereço** — o site mostra apenas "Itaperuna - RJ". Com o endereço confirmado, atualize `SITE.mapsUrl`
    e o bloco `address` dos dados estruturados no `index.html`.
-6. **Grafias** — nome confirmado como "Labeta" (bordado do jaleco). Falta confirmar o Instagram: "@dr.lucaslabelta" ou "@dr.lucaslabetta".
+6. **Grafias** — nome confirmado como "Labeta" (bordado do jaleco). Instagram confirmado: "@dr.lucaslabetta".
 7. **Open Graph** — após definir o domínio, troque `/og-image.jpg` por URL absoluta (ex.: `https://dominio.com.br/og-image.jpg`).
 8. **Favicon** — `public/favicon.svg` é um monograma provisório; substituir se houver identidade visual.
 
